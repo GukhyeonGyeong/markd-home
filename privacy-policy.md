@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: April 29, 2026**
+**Last updated: December 6, 2026**
 
 Eyaa Moment provides the MarkD app. This page informs you of our policies regarding the collection, use, and disclosure of information when you use our app.
 
@@ -11,6 +11,10 @@ MarkD does not collect any personally identifiable information. All documents yo
 ## Share Extension
 
 When you use the Share Extension to save content from other apps, that content is saved directly to your device. It is not sent to any external server or third party.
+
+## In-App Purchase
+
+MarkD Pro is sold as an in-app purchase processed by Apple. We never receive your payment details, name or Apple Account. To check whether you own Pro, or bought MarkD before it became free, the app asks Apple's StoreKit on your device. When you buy Pro, the app records an anonymous analytics event with the price and currency, which is not linked to your identity.
 
 ## Third-Party Services for Crash Reporting and Analytics
 
@@ -25,7 +29,8 @@ MarkD uses the following Google Firebase SDKs to improve app stability and quali
 |---|---|---|---|
 | Crash data (stack traces, device model, OS version) | Bug fixing | No | No |
 | Other diagnostic data | Performance monitoring | No | No |
-| Product interaction (screen views, feature usage) | Analytics | No | No |
+| Product interaction (screen views, feature usage, your answer to the optional one-question survey) | Analytics | No | No |
+| Purchases (whether MarkD Pro was bought, its price and currency) | Analytics | No | No |
 | Device ID (anonymous) | Analytics, app functionality | No | No |
 
 **What is NOT collected:**
